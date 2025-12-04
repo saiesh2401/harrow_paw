@@ -1,0 +1,72 @@
+import '../models/rescue_case_model.dart';
+
+class MockRescueData {
+  static List<RescueCase> getRescueCases() {
+    return [
+      RescueCase(
+        id: '1',
+        reporterName: 'John Doe',
+        reporterPhone: '+91 98765 43210',
+        animalType: AnimalType.dog,
+        description: 'Injured stray dog near the park, limping on front leg',
+        location: 'Central Park, Sector 17',
+        latitude: 28.7041,
+        longitude: 77.1025,
+        status: RescueStatus.pending,
+        reportedAt: DateTime.now().subtract(const Duration(hours: 2)),
+      ),
+      RescueCase(
+        id: '2',
+        reporterName: 'Sarah Smith',
+        reporterPhone: '+91 98765 43211',
+        animalType: AnimalType.cat,
+        description: 'Kitten stuck in tree, meowing for help',
+        location: 'Green Avenue, Block A',
+        latitude: 28.7051,
+        longitude: 77.1035,
+        status: RescueStatus.inProgress,
+        reportedAt: DateTime.now().subtract(const Duration(hours: 5)),
+        assignedTo: 'Rescue Team Alpha',
+      ),
+      RescueCase(
+        id: '3',
+        reporterName: 'Mike Johnson',
+        reporterPhone: '+91 98765 43212',
+        animalType: AnimalType.dog,
+        description: 'Abandoned puppy in cardboard box',
+        location: 'Market Street, Near Temple',
+        latitude: 28.7061,
+        longitude: 77.1045,
+        status: RescueStatus.completed,
+        reportedAt: DateTime.now().subtract(const Duration(days: 1)),
+        assignedTo: 'Rescue Team Beta',
+        completedAt: DateTime.now().subtract(const Duration(hours: 12)),
+      ),
+      RescueCase(
+        id: '4',
+        reporterName: 'Emily Brown',
+        reporterPhone: '+91 98765 43213',
+        animalType: AnimalType.bird,
+        description: 'Injured pigeon unable to fly',
+        location: 'Rose Garden, Gate 2',
+        latitude: 28.7071,
+        longitude: 77.1055,
+        status: RescueStatus.pending,
+        reportedAt: DateTime.now().subtract(const Duration(minutes: 30)),
+      ),
+      RescueCase(
+        id: '5',
+        reporterName: 'David Wilson',
+        reporterPhone: '+91 98765 43214',
+        animalType: AnimalType.cat,
+        description: 'Stray cat with eye infection',
+        location: 'Residential Complex, Tower B',
+        latitude: 28.7081,
+        longitude: 77.1065,
+        status: RescueStatus.inProgress,
+        reportedAt: DateTime.now().subtract(const Duration(hours: 8)),
+        assignedTo: 'Rescue Team Gamma',
+      ),
+    ];
+  }
+}
